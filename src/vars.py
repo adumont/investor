@@ -8,6 +8,6 @@ LOCAL_FILE_TIMESTAMP = (
 )
 
 MYINVESTOR_API_BASE_URL = (
-    "https://api.myinvestor.es/myinvestor-server/rest/public/fondos/find-fondos"
+    "https://api.myinvestor.es/cperf-server/rest/public/fondos/find-fondos"
     "?tipo=TODOS&token="
 )
